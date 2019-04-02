@@ -79,11 +79,6 @@ Adicionalmente a estos pasos, se indicara la posicion X e Y del rectangulo de co
 
 # Pruebas
 
-En este pundo, ya deberiamos poder encontrar nuestro objeto en el mapa si ejecutamos el programa.
-
-![](http://i.imgur.com/0qMbdI1.png)
-
-
 En este punto, ya deberiamos poder encontrar nuestro objeto en el mapa si ejecutamos el programa. 
 ![](http://i.imgur.com/0qMbdI1.png) 
 

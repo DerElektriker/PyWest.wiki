@@ -1,7 +1,7 @@
 # Introducción
 
 Esta pequeña pagina tiene la intención de ser una guía, MUY resumida de como agregar objetos al juego. 
-Si bien es algo pequaña, creo que sirve como para dar una idea, a groso modo, de la estructura que le da orden al juego.
+Si bien es algo pequeña, creo que sirve como para dar una idea, a groso modo, de la estructura que le da orden al juego.
 
 # Mapa
 
@@ -114,3 +114,11 @@ Para esto, es necesario guardar la Espada dentro del mapa como variable tipo "se
 Con esto se puede acceder a la espada dentro de otro metodo perteneciente al mapa, como ser el método "update".
 
 ![](http://i.imgur.com/7EM8yWi.png)
+
+Ahora es tiempo de trabajar en el método update de la espada. 
+
+![](http://i.imgur.com/GnQl8TO.png)
+
+Para utilizar el módulo "math", es necesario importarlo al comienzo del programa.
+
+![](http://i.imgur.com/vfjkfEM.png)

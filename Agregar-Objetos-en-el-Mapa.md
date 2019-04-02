@@ -25,7 +25,7 @@ Para crear un nuevo objeto, es necesario crear una clase que lo represente.
 En nuestro ejemplo vamos a crear una espada que flote en algun lugar del mapa
 
 Para empezar definimos una clase, en algun lugar del código, que sea una subclase de pygame.sprite.Sprite con su respectivo metodo __init__.
-![](http://i.imgur.com/XzbgS8K.png)
+![](http://i.imgur.com/EPRdQeJ.png)
 
 Ahora, como lo demanda la clase padre "Sprite", se debe definir la clase en la variable self.Image.
 
@@ -47,19 +47,20 @@ En el ejemplo se utilizo "./Images/Sword.png", que significa que busca la imagen
 
 Luego puede ser necesario realizar algunas llamadas extra para ajustar la imagen, por ejemplo, para hacer trasparente un determinado color y lograr el efecto de "fondo transparente". 
 
-![](http://i.imgur.com/LbCGLHi.png)
+![](http://i.imgur.com/XyTJ97I.png)
 
 Por ultimo, es necesario indicar cual va a ser el rectangulo de colision del nuestro objeto.
 Esto se hace definiendo un objeto Rect de pygame en una variable llamada "self.rect" dentro de la clase.
 
 Lo que se hace normalmente es pedir el rectangulo de la imagen del objeto, como se muestra a continuacíon.
 
-![](http://i.imgur.com/opjOUoC.png)
+![](http://i.imgur.com/w5WYgfK.png)
 
 La posicion del objeto se encuentra dentro del rectangulo de colision, es decir en "self.rect".
 Los objetos Rect de pygame tienen dos variables de posicion.
 
 self.rect.x
+
 self.rect.y
 
 Cambiando estas variables a lo largo del loop del juego, conseguiremos que el mismo se mueva por toda la pantalla.

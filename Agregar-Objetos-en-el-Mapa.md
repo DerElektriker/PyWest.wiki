@@ -122,3 +122,6 @@ Ahora es tiempo de trabajar en el método update de la espada.
 Para utilizar el módulo "math", es necesario importarlo al comienzo del programa.
 
 ![](http://i.imgur.com/vfjkfEM.png)
+
+
+![](https://media.giphy.com/media/1oHkKqRDY65rhzll1A/giphy.gif)

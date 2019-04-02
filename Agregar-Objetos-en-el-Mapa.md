@@ -43,5 +43,44 @@ Dentro del inicializador de nuestro objeto, se debe cargar la imagen y guadar en
  
 En el ejemplo se utilizo "./Images/Sword.png", que significa que busca la imagen en la carpeta Images, dentro de la carpeta del juego. Si esta imagen se encontrara en "C:/Sword.png"
 
+`img = pygame.image.load("C:/Sword.png").convert()`
+
+Luego puede ser necesario realizar algunas llamadas extra para ajustar la imagen, por ejemplo, para hacer trasparente un determinado color y lograr el efecto de "fondo transparente". 
 
 ![](http://i.imgur.com/LbCGLHi.png)
+
+Por ultimo, es necesario indicar cual va a ser el rectangulo de colision del nuestro objeto.
+Esto se hace definiendo un objeto Rect de pygame en una variable llamada "self.rect" dentro de la clase.
+
+Lo que se hace normalmente es pedir el rectangulo de la imagen del objeto, como se muestra a continuacíon.
+
+![](http://i.imgur.com/opjOUoC.png)
+
+La posicion del objeto se encuentra dentro del rectangulo de colision, es decir en "self.rect".
+Los objetos Rect de pygame tienen dos variables de posicion.
+
+self.rect.x
+self.rect.y
+
+Cambiando estas variables a lo largo del loop del juego, conseguiremos que el mismo se mueva por toda la pantalla.
+
+
+# Agregar el objeto al mapa
+
+Para indicarle al mapa que debe existir un nuevo objeto, es necesario dos cosas.
+
+* Crear el objeto en la inicializacion del mapa
+* Agregar el objeto a la lista de objetos del mapa
+
+Adicionalmente a estos pasos, se indicara la posicion X e Y del rectangulo de colision, para que se posicione el objeto en el mapa.
+
+![](http://i.imgur.com/Kkoj2P2.png)
+
+# Pruebas
+
+En este pundo, ya deberiamos poder encontrar nuestro objeto en el mapa si ejecutamos el programa.
+
+![](http://i.imgur.com/UT918f3.png)
+
+
+

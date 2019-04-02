@@ -47,14 +47,14 @@ En el ejemplo se utilizo "./Images/Sword.png", que significa que busca la imagen
 
 Luego puede ser necesario realizar algunas llamadas extra para ajustar la imagen, por ejemplo, para hacer trasparente un determinado color y lograr el efecto de "fondo transparente". 
 
-![](http://i.imgur.com/XyTJ97I.png)
+![](http://i.imgur.com/6Qiw8OT.png)
 
 Por ultimo, es necesario indicar cual va a ser el rectangulo de colision del nuestro objeto.
 Esto se hace definiendo un objeto Rect de pygame en una variable llamada "self.rect" dentro de la clase.
 
 Lo que se hace normalmente es pedir el rectangulo de la imagen del objeto, como se muestra a continuacíon.
 
-![](http://i.imgur.com/w5WYgfK.png)
+![](http://i.imgur.com/e62KbKj.png)
 
 La posicion del objeto se encuentra dentro del rectangulo de colision, es decir en "self.rect".
 Los objetos Rect de pygame tienen dos variables de posicion.

@@ -123,5 +123,8 @@ Para utilizar el módulo "math", es necesario importarlo al comienzo del program
 
 ![](http://i.imgur.com/vfjkfEM.png)
 
+Realizando estos cambios, queda la siguiente animación.
 
 ![](https://media.giphy.com/media/1oHkKqRDY65rhzll1A/giphy.gif)
+
+TO BE CONTINUED

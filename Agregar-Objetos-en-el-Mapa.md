@@ -81,7 +81,7 @@ Adicionalmente a estos pasos, se indicara la posicion X e Y del rectangulo de co
 
 En este pundo, ya deberiamos poder encontrar nuestro objeto en el mapa si ejecutamos el programa.
 
-![](http://i.imgur.com/UT918f3.png)
+![](http://i.imgur.com/0qMbdI1.png)
 
 
 

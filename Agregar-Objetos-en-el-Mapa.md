@@ -100,3 +100,17 @@ colisionando.
 ![](http://i.imgur.com/IS5XS1J.png) 
 
 ![](http://i.imgur.com/MxdHziW.png)
+
+# Agregando blingbling
+
+En esta sección agregaremos movimiento a la espada, para que esta flote en el mapa.
+
+Para que esta actualice su posición en el mapa, es necesario que cada vez que se actualice el mapa, se actualice también la espada.
+
+Para esto, es necesario guardar la Espada dentro del mapa como variable tipo "self.". Al momento de incluir la espada dentro del mapa habiamos daclarado la variable sin "self." por lo que es importante corregirlo en este momento.
+
+![](http://i.imgur.com/ADPd0Ki.png)
+
+Con esto se puede acceder a la espada dentro de otro metodo perteneciente al mapa, como ser el método "update".
+
+![](http://i.imgur.com/7EM8yWi.png)
